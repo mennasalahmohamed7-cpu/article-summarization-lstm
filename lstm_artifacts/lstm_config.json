@@ -1,0 +1,1 @@
+{"MAX_TEXT_LEN": 400, "MAX_SUM_LEN": 64, "UNITS": 256, "START": 5, "UNK": 1, "ROUGE": {"rouge1": 16.73, "rouge2": 1.98, "rougeL": 12.48}}
