@@ -12,6 +12,7 @@ A Streamlit app that generates a short summary of a news article or blog post. I
 | TextRank | Extractive | TF-IDF sentence graph + PageRank, tunable number of sentences |
 | BART-base fine-tuned | Abstractive | Our model, fine-tuned on 10k CNN/DailyMail articles ([`sama-0waleed-02/bart-base-cnn-summarizer`](https://huggingface.co/sama-0waleed-02/bart-base-cnn-summarizer)) |
 | DistilBART pretrained | Abstractive | [`sshleifer/distilbart-cnn-12-6`](https://huggingface.co/sshleifer/distilbart-cnn-12-6), used as a pretrained reference |
+| Seq2Seq LSTM + Attention | Abstractive | Our own LSTM trained from scratch, included for comparison |
 
 The app shows the summary, article and summary length, the compression ratio, and an explanation: highlighted sentences for the extractive models, and how much of the article the model could read for the abstractive ones.
 
