@@ -1,0 +1,10 @@
+streamlit
+transformers
+torch
+nltk
+networkx
+scikit-learn
+numpy
+# Optional on Streamlit Cloud to save memory/space: use the CPU build of torch by adding this line at the top:
+# --extra-index-url https://download.pytorch.org/whl/cpu
+tensorflow

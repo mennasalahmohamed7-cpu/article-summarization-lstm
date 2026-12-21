@@ -2,6 +2,8 @@ import re
 
 
 def clean_text_light(text):
+    """Light cleaning used by every model: removes news boilerplate, URLs, HTML and extra spaces.
+    Keeps case and punctuation (BART needs them)."""
     text = str(text)
     text = re.sub(r'^.{0,120}?\(CNN\)\s*(?:--|-|\u2014)?\s*', '', text, count=1)
     text = re.sub(r'^By \. [^.]{0,60}? \. ', '', text, count=1)

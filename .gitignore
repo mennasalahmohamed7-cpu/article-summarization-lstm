@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+.streamlit/secrets.toml
+
+# models, checkpoints and data (too large for GitHub; models are loaded from Hugging Face)
+*.safetensors
+*.bin
+*.pt
+*.h5
+*.keras
+final_summarizer/
+final_summarizer_results/
+bart-base-cnn/
+shared_data/
+*.csv
+*.zip
