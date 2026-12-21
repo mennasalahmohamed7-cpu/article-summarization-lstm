@@ -2,7 +2,7 @@
 
 A Streamlit app that generates a short summary of a news article or blog post. It lets you compare **extractive** methods (which copy the most important sentences) with **abstractive** models (which write a new summary).
 
-**Demo:** _add the Streamlit Cloud link here after deployment_
+**Demo:** https://article-summarizer-demo.streamlit.app
 
 ## Models in the app
 
@@ -26,7 +26,7 @@ The app shows the summary, article and summary length, the compression ratio, an
 | BART-base fine-tuned (10k) | 41.27 | 18.74 | 27.90 |
 | DistilBART pretrained (reference) | 44.61 | 21.50 | 30.57 |
 
-The Seq2Seq LSTM is evaluated in the notebooks only and is not part of the app, because its summaries are not readable enough.
+The Seq2Seq LSTM is also available in the app for comparison. Its summaries are much weaker than the pretrained models.
 
 ## Dataset
 
